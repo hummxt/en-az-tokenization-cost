@@ -1,10 +1,10 @@
 # The cost of language: token counts and API prices in English and Azerbaijani
 
-**Author:** [Your Name]  
-**Affiliation:** [Your Affiliation or Independent Researcher]  
-**Contact:** [Your Email]  
-**Date:** [Month Year]  
-**Code and Data:** The Python script (`run_experiment.py`) and raw outputs (`results.json`) are archived alongside this paper.
+**Author:** Hummet Azimzade  
+**Affiliation:** Independent Researcher  
+**Contact:** azimhummet@gmail.com  
+**Date:** December 29, 2026  
+**Code and Data:** https://github.com/hummxt/en-az-tokenization-cost
 
 ## Abstract
 
@@ -61,7 +61,7 @@ For the Hugging Face tokenizers, I turned off special boundary tokens (`add_spec
 
 For each tokenizer, I computed the corpus token ratio (total Azerbaijani tokens divided by total English tokens across all 1,012 pairs), the per-sentence ratio distribution (median, interquartile range, minimum, and maximum), and fertility (total tokens divided by total whitespace-delimited words; Rust et al., 2021).
 
-To estimate costs at 1,000,000 API requests, I used published standard OpenAI API rates (checked [DATE]): GPT-4o (`o200k_base`, \$2.50 per 1M input tokens / \$10.00 per 1M output tokens), GPT-4o-mini (`o200k_base`, \$0.15 / \$0.60), and GPT-4 Turbo (`cl100k_base`, \$10.00 / \$30.00). I modeled two workloads:
+To estimate costs at 1,000,000 API requests, I used published standard OpenAI API rates (checked December 29, 2026): GPT-4o (`o200k_base`, \$2.50 per 1M input tokens / \$10.00 per 1M output tokens), GPT-4o-mini (`o200k_base`, \$0.15 / \$0.60), and GPT-4 Turbo (`cl100k_base`, \$10.00 / \$30.00). I modeled two workloads:
 
 - Scenario 1 (single-sentence input): each request sends one sentence at the dataset's mean token length, with no output tokens billed.
 - Scenario 2 (standard request): each English request uses 500 input tokens and 250 output tokens; each Azerbaijani request scales both counts by the tokenizer's measured corpus ratio.
