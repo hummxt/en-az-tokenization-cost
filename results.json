@@ -1,0 +1,784 @@
+{
+  "corpus": {
+    "dataset": "FLORES-200 (devtest split)",
+    "languages": [
+      "eng_Latn",
+      "azj_Latn"
+    ],
+    "n_pairs": 1012,
+    "total_en_chars": 131966,
+    "total_az_chars": 143739,
+    "char_ratio_az_to_en": 1.0892,
+    "total_en_words": 21901,
+    "total_az_words": 19105,
+    "word_ratio_az_to_en": 0.8723,
+    "mean_en_words": 21.64,
+    "mean_az_words": 18.88,
+    "az_non_ascii_letter_pct": 18.73,
+    "python_version": "3.11.9",
+    "tiktoken_version": "0.14.0",
+    "tokenizers_version": "1.0.1"
+  },
+  "tokenizers": [
+    {
+      "name": "OpenAI r50k_base (GPT-3)",
+      "family": "Byte-level BPE (tiktoken)",
+      "vocab_size": 50257,
+      "total_en_tokens": 27044,
+      "total_az_tokens": 93586,
+      "corpus_ratio": 3.4605,
+      "mean_en_tokens": 26.72,
+      "mean_az_tokens": 92.48,
+      "median_en_tokens": 26.0,
+      "median_az_tokens": 87.0,
+      "mean_sentence_ratio": 3.505,
+      "median_sentence_ratio": 3.4286,
+      "sd_sentence_ratio": 0.8298,
+      "min_ratio": 1.3667,
+      "p05_ratio": 2.3092,
+      "p25_ratio": 2.9272,
+      "p75_ratio": 4.0,
+      "p95_ratio": 4.9396,
+      "max_ratio": 7.2105,
+      "en_fertility_tokens_per_word": 1.2348,
+      "az_fertility_tokens_per_word": 4.8985,
+      "pct_sentences_az_more_tokens": 100.0,
+      "examples": {
+        "min": {
+          "idx": 279,
+          "en": "The accused are named as Baba Kanjar, Bhutha Kanjar, Rampro Kanjar, Gaza Kanjar and Vishnu Kanjar.",
+          "az": "Müttəhimlərin adları Baba Kanjar, Bhutha Kanjar, Rampro Kanjar, Gaza Kanjar və Vishu Kanjar idi.",
+          "en_tokens": 30,
+          "az_tokens": 41,
+          "ratio": 1.367
+        },
+        "median": {
+          "idx": 84,
+          "en": "Water is spilling over the levee in a section 100 feet wide.",
+          "az": "Su 100 fut genişliyində bir bölmədə bəndin üstündən aşağı tökülürdü.",
+          "en_tokens": 14,
+          "az_tokens": 48,
+          "ratio": 3.429
+        },
+        "max": {
+          "idx": 48,
+          "en": "Hu encouraged developing countries \"to avoid the old path of polluting first and cleaning up later.\"",
+          "az": "Hu, inkişaf etməkdə olan ölkələri \"əvvəlcə ətraf mühitin çirklənməsinə səbəb olub, daha sonra bu çirkliliyi təmizləməklə əlaqəli ənənəvi üsulu artıq dəyişdirməyə\" səslədi.",
+          "en_tokens": 19,
+          "az_tokens": 137,
+          "ratio": 7.211
+        }
+      },
+      "word_splits": {
+        "Azərbaycan": {
+          "count": 6,
+          "pieces": [
+            "'Az'",
+            "'�'",
+            "'�'",
+            "'r'",
+            "'bay'",
+            "'can'"
+          ]
+        },
+        "universitetlərimizdə": {
+          "count": 12,
+          "pieces": [
+            "'un'",
+            "'ivers'",
+            "'it'",
+            "'et'",
+            "'l'",
+            "'�'",
+            "'�'",
+            "'rim'",
+            "'iz'",
+            "'d'",
+            "'�'",
+            "'�'"
+          ]
+        },
+        "məlumatlandırılması": {
+          "count": 12,
+          "pieces": [
+            "'m'",
+            "'�'",
+            "'�'",
+            "'l'",
+            "'umat'",
+            "'land'",
+            "'ı'",
+            "'r'",
+            "'ı'",
+            "'l'",
+            "'mas'",
+            "'ı'"
+          ]
+        },
+        "təhsil": {
+          "count": 5,
+          "pieces": [
+            "'t'",
+            "'�'",
+            "'�'",
+            "'hs'",
+            "'il'"
+          ]
+        },
+        "iqtisadiyyat": {
+          "count": 6,
+          "pieces": [
+            "'iq'",
+            "'tis'",
+            "'ad'",
+            "'iy'",
+            "'y'",
+            "'at'"
+          ]
+        },
+        "əməkdaşlıq": {
+          "count": 11,
+          "pieces": [
+            "'�'",
+            "'�'",
+            "'m'",
+            "'�'",
+            "'�'",
+            "'k'",
+            "'da'",
+            "'ş'",
+            "'l'",
+            "'ı'",
+            "'q'"
+          ]
+        }
+      }
+    },
+    {
+      "name": "OpenAI cl100k_base (GPT-3.5 / GPT-4)",
+      "family": "Byte-level BPE (tiktoken)",
+      "vocab_size": 100277,
+      "total_en_tokens": 27182,
+      "total_az_tokens": 71695,
+      "corpus_ratio": 2.6376,
+      "mean_en_tokens": 26.86,
+      "mean_az_tokens": 70.84,
+      "median_en_tokens": 26.0,
+      "median_az_tokens": 67.0,
+      "mean_sentence_ratio": 2.6752,
+      "median_sentence_ratio": 2.6394,
+      "sd_sentence_ratio": 0.5877,
+      "min_ratio": 1.2,
+      "p05_ratio": 1.8249,
+      "p25_ratio": 2.25,
+      "p75_ratio": 3.0274,
+      "p95_ratio": 3.7367,
+      "max_ratio": 5.2632,
+      "en_fertility_tokens_per_word": 1.2411,
+      "az_fertility_tokens_per_word": 3.7527,
+      "pct_sentences_az_more_tokens": 100.0,
+      "examples": {
+        "min": {
+          "idx": 269,
+          "en": "The fatalities were Nicholas Alden, 25, and Zachary Cuddeback, 21. Cuddeback had been the driver.",
+          "az": "Həyatını itirənlər 25 yaşlı Nikolas Alden və 21 yaşlı sürücü Zakari Kyudbek idi.",
+          "en_tokens": 30,
+          "az_tokens": 36,
+          "ratio": 1.2
+        },
+        "median": {
+          "idx": 453,
+          "en": "The Three Kingdoms was one of the bloodiest eras in Ancient China’s history thousands of people died fighting to sit in the highest seat in the grand palace at Xi’an.",
+          "az": "Bu Üç Krallıq dövrü, Qədim Çin tarixində minlərlə insanın Sianda yerləşən möhtəşəm sarayda ən yüksək taxta oturmaq uğrunda mübarizə apararaq dünyasını dəyişdiyi ən qanlı dövrlərdən idi.",
+          "en_tokens": 36,
+          "az_tokens": 95,
+          "ratio": 2.639
+        },
+        "max": {
+          "idx": 48,
+          "en": "Hu encouraged developing countries \"to avoid the old path of polluting first and cleaning up later.\"",
+          "az": "Hu, inkişaf etməkdə olan ölkələri \"əvvəlcə ətraf mühitin çirklənməsinə səbəb olub, daha sonra bu çirkliliyi təmizləməklə əlaqəli ənənəvi üsulu artıq dəyişdirməyə\" səslədi.",
+          "en_tokens": 19,
+          "az_tokens": 100,
+          "ratio": 5.263
+        }
+      },
+      "word_splits": {
+        "Azərbaycan": {
+          "count": 5,
+          "pieces": [
+            "'Az'",
+            "'ə'",
+            "'rb'",
+            "'ay'",
+            "'can'"
+          ]
+        },
+        "universitetlərimizdə": {
+          "count": 9,
+          "pieces": [
+            "'un'",
+            "'ivers'",
+            "'itet'",
+            "'l'",
+            "'ə'",
+            "'rim'",
+            "'iz'",
+            "'d'",
+            "'ə'"
+          ]
+        },
+        "məlumatlandırılması": {
+          "count": 8,
+          "pieces": [
+            "'m'",
+            "'ə'",
+            "'l'",
+            "'umat'",
+            "'land'",
+            "'ır'",
+            "'ıl'",
+            "'ması'"
+          ]
+        },
+        "təhsil": {
+          "count": 4,
+          "pieces": [
+            "'t'",
+            "'ə'",
+            "'hs'",
+            "'il'"
+          ]
+        },
+        "iqtisadiyyat": {
+          "count": 6,
+          "pieces": [
+            "'i'",
+            "'qt'",
+            "'is'",
+            "'adi'",
+            "'yy'",
+            "'at'"
+          ]
+        },
+        "əməkdaşlıq": {
+          "count": 8,
+          "pieces": [
+            "'ə'",
+            "'m'",
+            "'ə'",
+            "'k'",
+            "'da'",
+            "'ş'",
+            "'lı'",
+            "'q'"
+          ]
+        }
+      }
+    },
+    {
+      "name": "OpenAI o200k_base (GPT-4o / GPT-4o-mini)",
+      "family": "Byte-level BPE (tiktoken)",
+      "vocab_size": 200019,
+      "total_en_tokens": 26873,
+      "total_az_tokens": 46043,
+      "corpus_ratio": 1.7134,
+      "mean_en_tokens": 26.55,
+      "mean_az_tokens": 45.5,
+      "median_en_tokens": 25.0,
+      "median_az_tokens": 44.0,
+      "mean_sentence_ratio": 1.7332,
+      "median_sentence_ratio": 1.7,
+      "sd_sentence_ratio": 0.3301,
+      "min_ratio": 0.8947,
+      "p05_ratio": 1.2421,
+      "p25_ratio": 1.5,
+      "p75_ratio": 1.9167,
+      "p95_ratio": 2.3478,
+      "max_ratio": 3.2105,
+      "en_fertility_tokens_per_word": 1.227,
+      "az_fertility_tokens_per_word": 2.41,
+      "pct_sentences_az_more_tokens": 99.7,
+      "examples": {
+        "min": {
+          "idx": 230,
+          "en": "The program started at 8:30 p.m. local time (15.00 UTC).",
+          "az": "Yerli vaxt ilə 20:30-da proqram başladı (15.00 UTC).",
+          "en_tokens": 19,
+          "az_tokens": 17,
+          "ratio": 0.895
+        },
+        "median": {
+          "idx": 142,
+          "en": "Despite there being no tsunami threat, residents started to panic and began to leave their businesses and homes.",
+          "az": "Fırtına təhlükəsi olmasa da, bölgə əhalisi iş yerlərini və evlərini tələm-tələsik tərk edirdi.",
+          "en_tokens": 20,
+          "az_tokens": 34,
+          "ratio": 1.7
+        },
+        "max": {
+          "idx": 48,
+          "en": "Hu encouraged developing countries \"to avoid the old path of polluting first and cleaning up later.\"",
+          "az": "Hu, inkişaf etməkdə olan ölkələri \"əvvəlcə ətraf mühitin çirklənməsinə səbəb olub, daha sonra bu çirkliliyi təmizləməklə əlaqəli ənənəvi üsulu artıq dəyişdirməyə\" səslədi.",
+          "en_tokens": 19,
+          "az_tokens": 61,
+          "ratio": 3.211
+        }
+      },
+      "word_splits": {
+        "Azərbaycan": {
+          "count": 1,
+          "pieces": [
+            "'Azərbaycan'"
+          ]
+        },
+        "universitetlərimizdə": {
+          "count": 5,
+          "pieces": [
+            "'univers'",
+            "'itet'",
+            "'lər'",
+            "'imiz'",
+            "'də'"
+          ]
+        },
+        "məlumatlandırılması": {
+          "count": 5,
+          "pieces": [
+            "'m'",
+            "'əl'",
+            "'umat'",
+            "'landır'",
+            "'ılması'"
+          ]
+        },
+        "təhsil": {
+          "count": 2,
+          "pieces": [
+            "'tə'",
+            "'hsil'"
+          ]
+        },
+        "iqtisadiyyat": {
+          "count": 4,
+          "pieces": [
+            "'iq'",
+            "'tis'",
+            "'adi'",
+            "'yyat'"
+          ]
+        },
+        "əməkdaşlıq": {
+          "count": 4,
+          "pieces": [
+            "'əm'",
+            "'ək'",
+            "'daş'",
+            "'lıq'"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Meta Llama 3 (128k BPE)",
+      "family": "Byte-level BPE",
+      "vocab_size": 128256,
+      "total_en_tokens": 27171,
+      "total_az_tokens": 65646,
+      "corpus_ratio": 2.416,
+      "mean_en_tokens": 26.85,
+      "mean_az_tokens": 64.87,
+      "median_en_tokens": 26.0,
+      "median_az_tokens": 61.0,
+      "mean_sentence_ratio": 2.4492,
+      "median_sentence_ratio": 2.3934,
+      "sd_sentence_ratio": 0.5553,
+      "min_ratio": 1.0,
+      "p05_ratio": 1.6452,
+      "p25_ratio": 2.0625,
+      "p75_ratio": 2.7714,
+      "p95_ratio": 3.4457,
+      "max_ratio": 5.2105,
+      "en_fertility_tokens_per_word": 1.2406,
+      "az_fertility_tokens_per_word": 3.4361,
+      "pct_sentences_az_more_tokens": 99.9,
+      "examples": {
+        "min": {
+          "idx": 269,
+          "en": "The fatalities were Nicholas Alden, 25, and Zachary Cuddeback, 21. Cuddeback had been the driver.",
+          "az": "Həyatını itirənlər 25 yaşlı Nikolas Alden və 21 yaşlı sürücü Zakari Kyudbek idi.",
+          "en_tokens": 30,
+          "az_tokens": 30,
+          "ratio": 1.0
+        },
+        "median": {
+          "idx": 33,
+          "en": "A car bomb detonated at police headquarters in Gaziantep, Turkey yesterday morning killed two police officers and injured more than twenty other people.",
+          "az": "Dünən səhər Qaziantep polis mərkəzində bomba qoyulmuş avtomobilin partlaması nəticəsində iki polis işçisi şəhid olub, yaralıların sayı iyirmi nəfərdən çoxdur.",
+          "en_tokens": 28,
+          "az_tokens": 67,
+          "ratio": 2.393
+        },
+        "max": {
+          "idx": 48,
+          "en": "Hu encouraged developing countries \"to avoid the old path of polluting first and cleaning up later.\"",
+          "az": "Hu, inkişaf etməkdə olan ölkələri \"əvvəlcə ətraf mühitin çirklənməsinə səbəb olub, daha sonra bu çirkliliyi təmizləməklə əlaqəli ənənəvi üsulu artıq dəyişdirməyə\" səslədi.",
+          "en_tokens": 19,
+          "az_tokens": 99,
+          "ratio": 5.211
+        }
+      },
+      "word_splits": {
+        "Azərbaycan": {
+          "count": 5,
+          "pieces": [
+            "'Az'",
+            "'ÉĻ'",
+            "'rb'",
+            "'ay'",
+            "'can'"
+          ]
+        },
+        "universitetlərimizdə": {
+          "count": 9,
+          "pieces": [
+            "'un'",
+            "'ivers'",
+            "'itet'",
+            "'l'",
+            "'ÉĻ'",
+            "'rim'",
+            "'iz'",
+            "'d'",
+            "'ÉĻ'"
+          ]
+        },
+        "məlumatlandırılması": {
+          "count": 6,
+          "pieces": [
+            "'m'",
+            "'ÉĻ'",
+            "'l'",
+            "'umat'",
+            "'landÄ±r'",
+            "'Ä±lmasÄ±'"
+          ]
+        },
+        "təhsil": {
+          "count": 4,
+          "pieces": [
+            "'t'",
+            "'ÉĻ'",
+            "'hs'",
+            "'il'"
+          ]
+        },
+        "iqtisadiyyat": {
+          "count": 6,
+          "pieces": [
+            "'i'",
+            "'qt'",
+            "'is'",
+            "'adi'",
+            "'yy'",
+            "'at'"
+          ]
+        },
+        "əməkdaşlıq": {
+          "count": 7,
+          "pieces": [
+            "'ÉĻ'",
+            "'m'",
+            "'ÉĻ'",
+            "'k'",
+            "'daÅŁ'",
+            "'lÄ±'",
+            "'q'"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Alibaba Qwen2.5 (152k BPE)",
+      "family": "Byte-level BPE",
+      "vocab_size": 151665,
+      "total_en_tokens": 27621,
+      "total_az_tokens": 68811,
+      "corpus_ratio": 2.4913,
+      "mean_en_tokens": 27.29,
+      "mean_az_tokens": 68.0,
+      "median_en_tokens": 26.0,
+      "median_az_tokens": 64.0,
+      "mean_sentence_ratio": 2.5356,
+      "median_sentence_ratio": 2.4868,
+      "sd_sentence_ratio": 0.572,
+      "min_ratio": 1.12,
+      "p05_ratio": 1.7273,
+      "p25_ratio": 2.1241,
+      "p75_ratio": 2.88,
+      "p95_ratio": 3.5768,
+      "max_ratio": 5.2632,
+      "en_fertility_tokens_per_word": 1.2612,
+      "az_fertility_tokens_per_word": 3.6017,
+      "pct_sentences_az_more_tokens": 100.0,
+      "examples": {
+        "min": {
+          "idx": 627,
+          "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+          "az": "Planetimizin çaylarından okeanlara qarışan suyun 20 faizi Amazona aiddir.",
+          "en_tokens": 25,
+          "az_tokens": 28,
+          "ratio": 1.12
+        },
+        "median": {
+          "idx": 107,
+          "en": "A doctor who worked at Children's Hospital of Pittsburgh, Pennsylvania will be charged with aggravated murder after her mother was found dead in the trunk of her car Wednesday, authorities in Ohio say.",
+          "az": "Ohayo rəsmilərinin sözlərinə görə, Pensilvaniya ştatının Pittsburq Uşaq Xəstəxanasının həkimi çərşənbə günü maşınının yük yerində ölü tapılan anasının xüsusi amansızlıqla öldürülməsində ittiham ediləcək.",
+          "en_tokens": 37,
+          "az_tokens": 92,
+          "ratio": 2.486
+        },
+        "max": {
+          "idx": 48,
+          "en": "Hu encouraged developing countries \"to avoid the old path of polluting first and cleaning up later.\"",
+          "az": "Hu, inkişaf etməkdə olan ölkələri \"əvvəlcə ətraf mühitin çirklənməsinə səbəb olub, daha sonra bu çirkliliyi təmizləməklə əlaqəli ənənəvi üsulu artıq dəyişdirməyə\" səslədi.",
+          "en_tokens": 19,
+          "az_tokens": 100,
+          "ratio": 5.263
+        }
+      },
+      "word_splits": {
+        "Azərbaycan": {
+          "count": 5,
+          "pieces": [
+            "'Az'",
+            "'ÉĻ'",
+            "'rb'",
+            "'ay'",
+            "'can'"
+          ]
+        },
+        "universitetlərimizdə": {
+          "count": 9,
+          "pieces": [
+            "'un'",
+            "'ivers'",
+            "'itet'",
+            "'l'",
+            "'ÉĻ'",
+            "'rim'",
+            "'iz'",
+            "'d'",
+            "'ÉĻ'"
+          ]
+        },
+        "məlumatlandırılması": {
+          "count": 6,
+          "pieces": [
+            "'m'",
+            "'ÉĻ'",
+            "'l'",
+            "'umat'",
+            "'landÄ±r'",
+            "'Ä±lmasÄ±'"
+          ]
+        },
+        "təhsil": {
+          "count": 4,
+          "pieces": [
+            "'t'",
+            "'ÉĻ'",
+            "'hs'",
+            "'il'"
+          ]
+        },
+        "iqtisadiyyat": {
+          "count": 6,
+          "pieces": [
+            "'i'",
+            "'qt'",
+            "'is'",
+            "'adi'",
+            "'yy'",
+            "'at'"
+          ]
+        },
+        "əməkdaşlıq": {
+          "count": 8,
+          "pieces": [
+            "'ÉĻ'",
+            "'m'",
+            "'ÉĻ'",
+            "'k'",
+            "'da'",
+            "'ÅŁ'",
+            "'lÄ±'",
+            "'q'"
+          ]
+        }
+      }
+    },
+    {
+      "name": "XLM-RoBERTa (250k SentencePiece)",
+      "family": "SentencePiece Unigram",
+      "vocab_size": 250002,
+      "total_en_tokens": 30661,
+      "total_az_tokens": 35170,
+      "corpus_ratio": 1.1471,
+      "mean_en_tokens": 30.3,
+      "mean_az_tokens": 34.75,
+      "median_en_tokens": 29.0,
+      "median_az_tokens": 33.0,
+      "mean_sentence_ratio": 1.1546,
+      "median_sentence_ratio": 1.1392,
+      "sd_sentence_ratio": 0.2086,
+      "min_ratio": 0.6316,
+      "p05_ratio": 0.8333,
+      "p25_ratio": 1.0,
+      "p75_ratio": 1.2823,
+      "p95_ratio": 1.5,
+      "max_ratio": 2.1905,
+      "en_fertility_tokens_per_word": 1.4,
+      "az_fertility_tokens_per_word": 1.8409,
+      "pct_sentences_az_more_tokens": 74.31,
+      "examples": {
+        "min": {
+          "idx": 885,
+          "en": "Willingness of foreign governments to honour these documents is just as widely variable.",
+          "az": "Belə sənədlərə xarici dövlətlərin münasibəti olduqca dəyişkəndir.",
+          "en_tokens": 19,
+          "az_tokens": 12,
+          "ratio": 0.632
+        },
+        "median": {
+          "idx": 166,
+          "en": "Candidates can send representatives to witness every part of the process. In the evening, votes are counted by volunteers under heavy supervision, following specific procedures.",
+          "az": "Prosedurun hər mərhələsini müşahidə etmək üçün namizədlər öz təmsilçilərini təyin edə bilər. Toplanmış bütün səslər, axşam müəyyən prosedurlara əməl etməklə və müşahidə altında könüllü işçilər tərəfindən sayılır.",
+          "en_tokens": 36,
+          "az_tokens": 41,
+          "ratio": 1.139
+        },
+        "max": {
+          "idx": 48,
+          "en": "Hu encouraged developing countries \"to avoid the old path of polluting first and cleaning up later.\"",
+          "az": "Hu, inkişaf etməkdə olan ölkələri \"əvvəlcə ətraf mühitin çirklənməsinə səbəb olub, daha sonra bu çirkliliyi təmizləməklə əlaqəli ənənəvi üsulu artıq dəyişdirməyə\" səslədi.",
+          "en_tokens": 21,
+          "az_tokens": 46,
+          "ratio": 2.19
+        }
+      },
+      "word_splits": {
+        "Azərbaycan": {
+          "count": 1,
+          "pieces": [
+            "'▁Azərbaycan'"
+          ]
+        },
+        "universitetlərimizdə": {
+          "count": 3,
+          "pieces": [
+            "'▁universitet'",
+            "'lərimiz'",
+            "'də'"
+          ]
+        },
+        "məlumatlandırılması": {
+          "count": 2,
+          "pieces": [
+            "'▁məlumat'",
+            "'landırılması'"
+          ]
+        },
+        "təhsil": {
+          "count": 1,
+          "pieces": [
+            "'▁təhsil'"
+          ]
+        },
+        "iqtisadiyyat": {
+          "count": 1,
+          "pieces": [
+            "'▁iqtisadiyyat'"
+          ]
+        },
+        "əməkdaşlıq": {
+          "count": 1,
+          "pieces": [
+            "'▁əməkdaşlıq'"
+          ]
+        }
+      }
+    }
+  ],
+  "cost_analysis": [
+    {
+      "model": "GPT-4o",
+      "tokenizer": "OpenAI o200k_base (GPT-4o / GPT-4o-mini)",
+      "input_price_per_1m": 2.5,
+      "output_price_per_1m": 10.0,
+      "corpus_ratio": 1.7134,
+      "scenario_1_sentence_input_only": {
+        "en_tokens_per_req": 26.55,
+        "az_tokens_per_req": 45.5,
+        "en_cost_1m_reqs_usd": 66.38,
+        "az_cost_1m_reqs_usd": 113.75,
+        "extra_cost_usd": 47.38
+      },
+      "scenario_2_500in_250out_en_equiv": {
+        "en_in_tokens": 500.0,
+        "en_out_tokens": 250.0,
+        "az_in_tokens": 856.7,
+        "az_out_tokens": 428.4,
+        "en_cost_1m_reqs_usd": 3750.0,
+        "az_cost_1m_reqs_usd": 6425.25,
+        "extra_cost_usd": 2675.25
+      }
+    },
+    {
+      "model": "GPT-4o-mini",
+      "tokenizer": "OpenAI o200k_base (GPT-4o / GPT-4o-mini)",
+      "input_price_per_1m": 0.15,
+      "output_price_per_1m": 0.6,
+      "corpus_ratio": 1.7134,
+      "scenario_1_sentence_input_only": {
+        "en_tokens_per_req": 26.55,
+        "az_tokens_per_req": 45.5,
+        "en_cost_1m_reqs_usd": 3.98,
+        "az_cost_1m_reqs_usd": 6.83,
+        "extra_cost_usd": 2.84
+      },
+      "scenario_2_500in_250out_en_equiv": {
+        "en_in_tokens": 500.0,
+        "en_out_tokens": 250.0,
+        "az_in_tokens": 856.7,
+        "az_out_tokens": 428.4,
+        "en_cost_1m_reqs_usd": 225.0,
+        "az_cost_1m_reqs_usd": 385.51,
+        "extra_cost_usd": 160.51
+      }
+    },
+    {
+      "model": "GPT-4 Turbo",
+      "tokenizer": "OpenAI cl100k_base (GPT-3.5 / GPT-4)",
+      "input_price_per_1m": 10.0,
+      "output_price_per_1m": 30.0,
+      "corpus_ratio": 2.6376,
+      "scenario_1_sentence_input_only": {
+        "en_tokens_per_req": 26.86,
+        "az_tokens_per_req": 70.84,
+        "en_cost_1m_reqs_usd": 268.6,
+        "az_cost_1m_reqs_usd": 708.4,
+        "extra_cost_usd": 439.8
+      },
+      "scenario_2_500in_250out_en_equiv": {
+        "en_in_tokens": 500.0,
+        "en_out_tokens": 250.0,
+        "az_in_tokens": 1318.8,
+        "az_out_tokens": 659.4,
+        "en_cost_1m_reqs_usd": 12500.0,
+        "az_cost_1m_reqs_usd": 32970.0,
+        "extra_cost_usd": 20470.0
+      }
+    }
+  ]
+}
